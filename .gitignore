@@ -33,3 +33,8 @@ Thumbs.db
 # Temp files
 tmp/
 temp/
+
+# AI agent skills
+.agents/
+.claude/
+skills-lock.json
